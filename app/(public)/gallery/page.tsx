@@ -11,6 +11,13 @@ const ITEMS = [
   { img: LAND_IMAGES.forest, caption: 'Natural surroundings — sample photo' },
   { img: LAND_IMAGES.mistyHills, caption: 'Hillside plots — sample photo' },
   { img: LAND_IMAGES.house, caption: 'What your plot can become — sample photo' },
+  // Round 2B additions — all verified live (HTTP 200) on 10 Dec 2026.
+  { img: LAND_IMAGES.mountainSun, caption: 'Hillside land at sunrise — sample photo' },
+  { img: LAND_IMAGES.lakeHills, caption: 'Open land near the hills — sample photo' },
+  { img: LAND_IMAGES.forestSun, caption: 'Green surroundings, sun through the trees — sample photo' },
+  { img: LAND_IMAGES.houseDusk, caption: 'A finished home at dusk — sample photo' },
+  { img: LAND_IMAGES.houseStreet, caption: 'A home on a residential street — sample photo' },
+  { img: LAND_IMAGES.forestMist, caption: 'Natural bush surroundings — sample photo' },
 ];
 
 export default function GalleryPage() {

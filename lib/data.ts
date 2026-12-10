@@ -81,7 +81,68 @@ export const LAND_IMAGES = {
     'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&q=80&auto=format&fit=crop',
   house:
     'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80&auto=format&fit=crop',
+  // Round 2B additions — all verified live (HTTP 200) on 10 Dec 2026.
+  mountainSun:
+    'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80&auto=format&fit=crop',
+  lakeHills:
+    'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&q=80&auto=format&fit=crop',
+  forestSun:
+    'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=1200&q=80&auto=format&fit=crop',
+  houseDusk:
+    'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&q=80&auto=format&fit=crop',
+  housePool:
+    'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1200&q=80&auto=format&fit=crop',
+  lakeCabin:
+    'https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=1200&q=80&auto=format&fit=crop',
+  houseStreet:
+    'https://images.unsplash.com/photo-1449844908441-8829872d2607?w=1200&q=80&auto=format&fit=crop',
+  houseBrick:
+    'https://images.unsplash.com/photo-1523217582562-09d0def993a6?w=1200&q=80&auto=format&fit=crop',
+  forestMist:
+    'https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?w=1200&q=80&auto=format&fit=crop',
 };
+
+// Locations showcase (Round 2B). Sample photos and generic descriptions only —
+// Westrako replaces each photo and line with real site photos and real
+// descriptions. No prices, no statistics, no claims about any location.
+export type LocationShowcase = {
+  location: (typeof LOCATIONS)[number];
+  image: string;
+  blurb: string;
+};
+
+export const LOCATION_SHOWCASE: LocationShowcase[] = [
+  {
+    location: 'Shai Hills',
+    image: LAND_IMAGES.mountainSun,
+    blurb: 'Sample photo. Open, green land with room to grow — a quieter setting for your first home.',
+  },
+  {
+    location: 'Dawhenya',
+    image: LAND_IMAGES.fieldGreen,
+    blurb: 'Sample photo. Greenfield plots close to the main road and the Tema corridor.',
+  },
+  {
+    location: 'Tsopoli',
+    image: LAND_IMAGES.countryRoad,
+    blurb: 'Sample photo. An affordable entry point around Tema, with road access to the site.',
+  },
+  {
+    location: 'Afienya',
+    image: LAND_IMAGES.forestSun,
+    blurb: 'Sample photo. Larger plots in a natural, green setting — room for a bigger home.',
+  },
+  {
+    location: 'Oyibi',
+    image: LAND_IMAGES.lakeHills,
+    blurb: 'Sample photo. A quiet, developing area off the Dodowa road.',
+  },
+  {
+    location: 'Tema Community 25',
+    image: LAND_IMAGES.houseDusk,
+    blurb: 'Sample photo. Serviced plots in a well-known, established community.',
+  },
+];
 
 const SAMPLE_FEATURES = [
   'Registered land',
@@ -222,16 +283,33 @@ export const seedPosts: BlogPost[] = [
     ],
   },
   {
-    id: 'post-3',
-    slug: 'how-the-50-percent-plan-works',
-    title: 'How the 50% allocation plan works',
-    date: '2026-11-17',
+    id: 'post-4',
+    slug: 'how-to-plan-your-first-site-viewing',
+    title: 'How to plan your first site viewing',
+    date: '2026-12-10',
     excerpt:
-      'Sample post. Pay half, get allocated, then spread the rest over six months. Here is the plan, step by step.',
+      'Sample post. A site viewing is free — and it is the most important step before you pay. Here is how to make the most of it.',
     body: [
-      'Sample post. Our flexible installment plan is simple. You choose your plot, agree the price, and pay 50% to get allocated. Allocation means the plot is marked out in your name.',
-      'The remaining 50% is spread over six months. You pay in monthly installments, and your documents are processed as payments complete.',
-      'You can also swap a car for land under our car-swap offer — bring your car, we agree a value together, and the value counts towards your plot. Ask us for the details.',
+      'Sample post. A site viewing costs you nothing, and it tells you more than any photo or description can. Before you book, decide what matters to you: how far you are willing to travel, what size of plot you need, and what your budget looks like.',
+      'When you arrive, walk the plot yourself. Check the boundaries, look at the road that leads in, and notice what is around it — houses, farms, open land. Ask how the area looks when it rains, and whether the road stays passable.',
+      'Bring someone you trust — a family member, a friend, or your surveyor. A second pair of eyes notices things you might miss, and a surveyor can confirm the boundaries on the spot.',
+      'Ask questions and write the answers down. What is included in the price? When does allocation happen? What are the payment dates? If anything is unclear, ask again before you pay anything.',
+      'After the viewing, take your time. A good plot will still be there tomorrow — and if it is not, there will be another one. Book your free viewing with us and see the land for yourself.',
+    ],
+  },
+  {
+    id: 'post-5',
+    slug: 'buying-land-to-build-later',
+    title: 'Buying land to build later: what to think about',
+    date: '2026-12-09',
+    excerpt:
+      'Sample post. Not everyone builds straight away. If you are buying land now and building later, here is what to plan for.',
+    body: [
+      'Sample post. Many buyers purchase a plot now and build in a year or two. That can be a sensible plan — but only if you buy with the future in mind.',
+      'First, think about access. A plot that is easy to reach today should still be easy to reach when the building materials arrive. Check the road, and ask whether it is used by heavy vehicles.',
+      'Second, think about the neighbourhood. Is it growing, with new houses going up? A developing area usually means water, electricity and roads follow — ask us what is already in place and what is planned.',
+      'Third, keep your documents safe and keep paying attention. Visit the plot from time to time, keep every receipt, and stay in touch with us. Your land should never be out of sight and out of mind.',
+      'Finally, agree your payment plan before you buy. Spreading the cost over months makes a later build easier to plan. Talk to us about the 50% allocation plan and the car-swap option.',
     ],
   },
 ];

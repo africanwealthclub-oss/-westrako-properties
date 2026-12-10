@@ -84,25 +84,33 @@ export default function AdminLayout({ children }: { children: ReactNode }) {
   return (
     <div className="admin-shell">
       <nav className="admin-rail" aria-label="Admin menu">
-        <Link href="/admin" className="rail-logo" title="Westrako Properties">
-          W
+        <Link href="/admin" className="rail-brand" title="Westrako Properties">
+          <span className="rail-logo">W</span>
+          <span className="rail-word">
+            <span className="rail-word-name">Westrako Properties</span>
+            <span className="rail-word-sub">Land sales</span>
+          </span>
         </Link>
         {NAV.map((item) => (
           <Link
             key={item.href}
             href={item.href}
             title={item.label}
-            className={pathname === item.href ? 'active' : ''}
+            className={`rail-item${pathname === item.href ? ' active' : ''}`}
           >
             {item.icon}
+            <span className="rail-label">{item.label}</span>
           </Link>
         ))}
-        <Link href="/" title="View live site" style={{ marginTop: 'auto' }}>
+        <Link href="/" title="View live site" className="rail-item" style={{ marginTop: 'auto' }}>
           ↗
+          <span className="rail-label">View live site</span>
         </Link>
-        <a href="#" title="Sign out" onClick={(e) => { e.preventDefault(); signOut(); }}>
+        <a href="#" title="Sign out" className="rail-item" onClick={(e) => { e.preventDefault(); signOut(); }}>
           ⏻
+          <span className="rail-label">Sign out</span>
         </a>
+        <div className="rail-foot">Admin dashboard · Demo</div>
       </nav>
       <div className="admin-main">
         <div className="admin-head">
